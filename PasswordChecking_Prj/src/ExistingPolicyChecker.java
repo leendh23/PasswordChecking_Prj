@@ -2,30 +2,6 @@
 import java.util.Arrays;
 import java.util.List;
 
-/**
- * ExistingPolicyChecker  (Member 1's part)
- *
- * PURPOSE:
- *   Checks a password against the organization's EXISTING password policy,
- *   so the team can later compare it with the improved policy (rubric item:
- *   "comparing password rule compliance").
- *
- * WHICH RULES CAN A PROGRAM CHECK?
- *   (a) at least 8 characters ............................ YES  (checked here)
- *   (b) uppercase + lowercase + at least one number ....... YES  (checked here)
- *   (c) change every 60 days .............................. NO   (needs dates/time, not a password check)
- *   (d) cannot reuse previous five passwords .............. YES  (checked here, using a history list)
- *   (e) lock account after 5 failed attempts for 30 min ... NO   (needs login attempts, not a password check)
- *   (f), (g), (h) ......................................... NO   (human behaviour / system settings)
- *
- * HOW OTHER MEMBERS USE THIS CLASS:
- *   List<String> problems = ExistingPolicyChecker.check(password, history);
- *   If the list is EMPTY, the password is compliant with the existing policy.
- *
- * NOTE: This is a teaching demo. A real system must NEVER store passwords in
- * plain text (it stores salted hashes). We keep plain text here only to keep
- * the code simple.
- */
 public class ExistingPolicyChecker {
 
     // "final" means the value can never change. "static" means it belongs to the class itself.
