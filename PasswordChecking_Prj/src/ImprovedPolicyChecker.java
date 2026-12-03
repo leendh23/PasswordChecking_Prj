@@ -9,22 +9,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-/**
- * ImprovedPolicyChecker  (Member 2's part)
- *
- * Checks a password against the IMPROVED policy from our report (Task 1, Q3, Table 3),
- * so the team can compare it with ExistingPolicyChecker.
- *
- * RULES CHECKED HERE (numbers match Table 3):
- *   1  length: at least 12 characters ........ (16 for administrators = rule 10)
- *   2  blocklist: not a common password, and must not contain the username
- *   3  reuse: not one of the last 24 passwords
- * The other rules are not password checks (MFA, lockout, storage, password managers).
- *
- * USAGE (same idea as ExistingPolicyChecker):
- *   List<String> problems = ImprovedPolicyChecker.check(password, history);
- *   An EMPTY list means the password is compliant.
- */
 public class ImprovedPolicyChecker {
 
     private static final int MIN_LENGTH_USER = 12;
